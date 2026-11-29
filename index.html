@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="Void Cloud — premium, reliable and budget-friendly game server hosting.">
+  <title>Void Cloud | Premium Server Hosting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080910;--panel:#111321;--panel2:#15182a;--line:rgba(173,157,255,.16);--text:#f5f4ff;--muted:#a3a5bb;--purple:#9275ff;--blue:#5b8cff;--glow:rgba(130,99,255,.24);--green:#83e3bd}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,rgba(91,74,190,.22),transparent 38%),radial-gradient(ellipse at 0% 40%,rgba(34,74,145,.12),transparent 32%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07);position:sticky;top:0;z-index:20;background:rgba(8,9,16,.82);backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:.4px;font-size:20px}.brand img{width:42px;height:42px;object-fit:cover;border-radius:13px;border:1px solid #7662d9;box-shadow:0 0 25px var(--glow)}.brand span{color:#a995ff}.navlinks{display:flex;gap:28px;color:#c1c2d2;font-size:14px}.navlinks a:hover{color:white}.navright{display:flex;align-items:center;gap:12px}.cart-btn,.discord-btn,.primary-btn,.secondary-btn{border:0;cursor:pointer;border-radius:12px;font-weight:700;transition:.2s}.cart-btn{background:#17192a;color:white;border:1px solid var(--line);padding:10px 15px}.cart-count{display:inline-grid;place-items:center;background:var(--purple);color:#080910;width:20px;height:20px;border-radius:50%;font-size:11px;margin-left:5px}.discord-btn,.primary-btn{background:linear-gradient(115deg,#8b6cff,#557cff);color:white;padding:12px 18px;box-shadow:0 8px 28px rgba(105,91,255,.2)}.discord-btn:hover,.primary-btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+    .hero{padding:92px 0 76px;text-align:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:460px;height:300px;left:50%;top:5px;transform:translateX(-50%);background:#7558ff;filter:blur(150px);opacity:.18;pointer-events:none}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(20,21,39,.7);border-radius:99px;padding:7px 13px;color:#c7bbff;font-size:12px;letter-spacing:1.2px;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1,h2,h3,p{margin-top:0}.hero h1{font:700 clamp(42px,7vw,76px)/1.05 'Space Grotesk',sans-serif;letter-spacing:-3px;margin:25px auto 18px;max-width:850px}.gradient{background:linear-gradient(100deg,#fff 15%,#b8a6ff 48%,#6ea2ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:17px}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.secondary-btn{padding:12px 18px;color:#e6e3ff;background:rgba(255,255,255,.04);border:1px solid var(--line)}.secondary-btn:hover{background:rgba(255,255,255,.09)}.trust{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:46px;color:#aeb0c4;font-size:12px}.trust span{display:flex;align-items:center;gap:8px}.trust b{color:#dedaff;font-weight:600}
+    .section{padding:54px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font:700 clamp(28px,4vw,40px) 'Space Grotesk',sans-serif;margin-bottom:8px}.section-head p{color:var(--muted);margin:0}.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:28px 0 30px}.tab{background:#111321;border:1px solid var(--line);color:#bfc0d1;padding:10px 17px;border-radius:10px;cursor:pointer;font-weight:600}.tab.active,.tab:hover{background:rgba(137,111,255,.18);color:white;border-color:rgba(155,131,255,.55)}.plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.plan{background:linear-gradient(155deg,rgba(25,27,47,.96),rgba(14,16,27,.96));border:1px solid var(--line);border-radius:18px;padding:23px;position:relative;overflow:hidden;transition:.22s;display:flex;flex-direction:column;min-height:335px}.plan:before{content:"";position:absolute;width:150px;height:130px;right:-75px;top:-80px;background:var(--purple);filter:blur(85px);opacity:.18}.plan:hover{transform:translateY(-5px);border-color:rgba(158,137,255,.55);box-shadow:0 16px 45px rgba(0,0,0,.22)}.plan.featured{border-color:rgba(146,117,255,.58);box-shadow:inset 0 1px rgba(255,255,255,.05),0 0 35px rgba(118,91,255,.08)}.tag{display:inline-block;color:#cbbfff;background:rgba(137,111,255,.13);border:1px solid rgba(137,111,255,.2);border-radius:99px;padding:4px 9px;font-size:10px;letter-spacing:1px;text-transform:uppercase;width:max-content;margin-bottom:13px}.plan h3{font:700 22px 'Space Grotesk',sans-serif;margin:0 0 5px}.desc{color:var(--muted);font-size:12px;min-height:40px;margin-bottom:17px}.specs{display:grid;gap:10px;margin-bottom:20px}.spec{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#b9bbce}.spec strong{color:#f4f2ff;font-weight:700;text-align:right}.price{margin-top:auto;padding-top:17px;border-top:1px solid rgba(255,255,255,.07);display:flex;align-items:end;justify-content:space-between;gap:8px}.price strong{font:700 25px 'Space Grotesk',sans-serif}.price small{display:block;color:#9698ae;font-size:11px}.add-btn{background:rgba(139,111,255,.16);border:1px solid rgba(153,129,255,.36);color:#e9e3ff;padding:10px 13px;border-radius:10px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.add-btn:hover{background:var(--purple);color:white}.custom .price strong{font-size:18px}
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.feature{padding:20px;border:1px solid var(--line);border-radius:15px;background:rgba(17,19,33,.7)}.feature .ico{font-size:21px;margin-bottom:10px}.feature h3{font:600 15px 'Space Grotesk',sans-serif;margin-bottom:5px}.feature p{font-size:12px;color:var(--muted);margin:0}.cta{margin:45px 0 75px;padding:42px;border:1px solid var(--line);border-radius:22px;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(128,99,255,.19),transparent 65%),#111321}.cta h2{font:700 30px 'Space Grotesk',sans-serif;margin-bottom:8px}.cta p{color:var(--muted);margin-bottom:20px}.footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 0;color:#85879d;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footer a{color:#c3b7ff}
+    .overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:40;opacity:0;pointer-events:none;transition:.2s}.overlay.open{opacity:1;pointer-events:auto}.drawer{position:fixed;z-index:41;right:0;top:0;height:100%;width:min(420px,100%);background:#101220;border-left:1px solid var(--line);padding:25px;transform:translateX(102%);transition:.25s;display:flex;flex-direction:column}.drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.drawer-head h2{font:700 22px 'Space Grotesk',sans-serif;margin:0}.close{background:#202238;border:1px solid var(--line);color:white;width:36px;height:36px;border-radius:10px;cursor:pointer}.cart-items{overflow:auto;flex:1;padding:12px 0}.cart-item{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;gap:10px}.cart-item strong{display:block;font-size:14px}.cart-item small{color:var(--muted)}.remove{background:none;border:0;color:#ff9baf;cursor:pointer}.cart-total{border-top:1px solid var(--line);padding-top:17px}.cart-total p{display:flex;justify-content:space-between;color:#c6c7d6}.cart-total .primary-btn{width:100%;margin-top:8px}.empty{color:var(--muted);text-align:center;padding:40px 0}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#20243a;border:1px solid var(--line);color:white;padding:12px 17px;border-radius:12px;z-index:60;opacity:0;pointer-events:none;transition:.2s;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:900px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.features{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.container{width:min(100% - 28px,1160px)}.nav{height:68px}.navlinks{display:none}.brand{font-size:17px}.brand img{width:36px;height:36px}.discord-btn{padding:10px 12px;font-size:12px}.hero{padding:70px 0 52px}.hero h1{letter-spacing:-1.8px}.hero p{font-size:15px}.trust{gap:14px}.section{padding:38px 0}.plan-grid{grid-template-columns:1fr}.plan{min-height:0}.desc{min-height:0}.features{grid-template-columns:1fr 1fr}.cta{padding:30px 18px}.cta h2{font-size:25px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:7px}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:15px">
+      <a class="brand" href="#home"><img src="server-icon.png" alt="Void Cloud logo"><span>VOID</span> CLOUD</a>
+      <nav class="navlinks"><a href="#plans">Hosting Plans</a><a href="#features">Features</a><a href="#support">Support</a></nav>
+      <div class="navright"><button class="cart-btn" onclick="openCart()" aria-label="Open cart">Cart <span class="cart-count" id="cartCount">0</span></button><a class="discord-btn" href="https://discord.gg/voidcloud-tm-1554125022124056741" target="_blank" rel="noopener">Join Discord ↗</a></div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero"><div class="container">
+      <div class="eyebrow"><i class="pulse"></i> Infrastructure for your next idea</div>
+      <h1>Power your world with <span class="gradient">Void Cloud.</span></h1>
+      <p>Reliable, high-performance server hosting with flexible resources, fast NVMe storage and plans built for every community.</p>
+      <div class="hero-actions"><a class="primary-btn" href="#plans">Explore hosting plans ↓</a><a class="secondary-btn" href="https://discord.gg/voidcloud-tm-1554125022124056741" target="_blank" rel="noopener">Talk to our team ↗</a></div>
+      <div class="trust"><span>✦ <b>Gen4 NVMe</b> Storage</span><span>◈ <b>DDoS</b> Mitigation</span><span>⚡ <b>Fast</b> Deployment</span><span>⌘ <b>Flexible</b> Resources</span></div>
+    </div></section>
+
+    <section class="section" id="plans"><div class="container">
+      <div class="section-head"><h2>Find your perfect <span class="gradient">server plan</span></h2><p>Choose a tier, add it to your cart and continue to Discord to complete your order.</p></div>
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-category="starter">Starter Plans</button>
+        <button class="tab" data-category="budget">Budget Plans</button>
+        <button class="tab" data-category="premium">Premium Plans</button>
+      </div>
+      <div class="plan-grid" id="planGrid"></div>
+    </div></section>
+
+    <section class="section" id="features"><div class="container">
+      <div class="section-head"><h2>Built for <span class="gradient">performance</span></h2><p>The essentials for a smooth and dependable hosting experience.</p></div>
+      <div class="features">
+        <article class="feature"><div class="ico">🛡️</div><h3>DDoS Mitigation</h3><p>Added network protection for your server environment.</p></article>
+        <article class="feature"><div class="ico">💾</div><h3>Gen4 NVMe Storage</h3><p>Fast storage for worlds, files and server data.</p></article>
+        <article class="feature"><div class="ico">⚡</div><h3>Quick Deployment</h3><p>Get your hosting environment provisioned with ease.</p></article>
+        <article class="feature"><div class="ico">🌐</div><h3>Flexible Locations</h3><p>Ask our team for currently available hosting locations.</p></article>
+      </div>
+    </div></section>
+
+    <section class="container" id="support"><div class="cta"><h2>Ready to launch?</h2><p>Have questions or need a custom architecture? Our team can help you choose the right resources.</p><a class="primary-btn" href="https://discord.gg/voidcloud-tm-1554125022124056741" target="_blank" rel="noopener">Open Void Cloud Discord ↗</a></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div>© <span id="year"></span> Void Cloud. All rights reserved.</div><span>Enterprise DDoS Mitigation · High-Speed NVMe · Instant Deployment</span><span><a href="https://discord.gg/voidcloud-tm-1554125022124056741" target="_blank" rel="noopener">Discord Support ↗</a></span></div></footer>
+
+  <div class="overlay" id="overlay" onclick="closeCart()"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><h2>Your cart</h2><button class="close" onclick="closeCart()" aria-label="Close cart">✕</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-total"><p><span>Selected plans</span><strong id="cartTotal">0</strong></p><button class="primary-btn" onclick="checkout()">Continue to Discord ↗</button></div>
+  </aside>
+  <div class="toast" id="toast">Added to cart — opening Discord…</div>
+
+  <script>
+    const DISCORD_INVITE = 'https://discord.gg/voidcloud-tm-1554125022124056741';
+    const plans = {
+      starter: [
+        {name:'Nova',ram:'2 GB',cpu:'65%',storage:'15 GB',price:'₹20',usd:'$0.23',desc:'Lightweight hosting for private servers and testing.'},
+        {name:'Pulsar',ram:'4 GB',cpu:'120%',storage:'30 GB',price:'₹60',usd:'$0.68',desc:'Reliable performance for survival servers and plugins.'},
+        {name:'Quasar',ram:'6 GB',cpu:'180%',storage:'20 GB',price:'₹90',usd:'$1.02',desc:'Balanced resources for growing multiplayer communities.'},
+        {name:'Nebula',ram:'8 GB',cpu:'250%',storage:'30 GB',price:'₹120',usd:'$1.36',desc:'Enhanced power for plugins and moderate player counts.',featured:true},
+        {name:'Eclipse',ram:'12 GB',cpu:'300%',storage:'50 GB',price:'₹180',usd:'$2.05',desc:'Built for demanding servers and larger communities.'},
+        {name:'Singularity',ram:'24 GB',cpu:'400%',storage:'80 GB',price:'₹360',usd:'$4.09',desc:'High-performance hosting for large multiplayer networks.'},
+        {name:'Apex',ram:'48 GB',cpu:'800%',storage:'100 GB',price:'₹720',usd:'$8.18',desc:'Maximum performance for enterprise workloads.'},
+        {name:'Custom Architecture',custom:true,desc:'Tailored RAM, CPU, storage and deployment options.',price:'Contact for pricing'}
+      ],
+      budget: [
+        {name:'Essential Engine',ram:'4 GB',cpu:'100%',storage:'20 GB',price:'₹89',usd:'$0.99',desc:'Baseline architecture for private staging and code sandboxing.'},
+        {name:'Xenora Matrix',ram:'8 GB',cpu:'200%',storage:'35 GB',price:'₹175',usd:'$1.99',desc:'Optimized for high-tick vanilla cooperative play.'},
+        {name:'Apex Tier',ram:'12 GB',cpu:'300%',storage:'50 GB',price:'₹351',usd:'$3.99',desc:'For expanding communities and production plugin setups.',featured:true},
+        {name:'Quantum Core',ram:'24 GB',cpu:'400%',storage:'100 GB',price:'₹615',usd:'$6.99',desc:'High-performance processing for continuous heavy workloads.'},
+        {name:'Nova Nexus',ram:'32 GB',cpu:'600%',storage:'150 GB',price:'₹879',usd:'$9.99',desc:'A larger resource pool for concurrent player processing.'},
+        {name:'Enterprise Overlord',ram:'48 GB',cpu:'800%',storage:'200 GB',price:'₹1,143',usd:'$12.99',desc:'For massive modpacks and demanding network workloads.'},
+        {name:'Custom Core Architecture',custom:true,desc:'Custom resource frameworks and deployment options.',price:'Contact for pricing'}
+      ],
+      premium: [
+        {name:'Vanguard Node',ram:'4 GB',cpu:'150%',storage:'20 GB',price:'₹249',usd:'$2.99',desc:'High-priority baseline for optimized private server testing.'},
+        {name:'Catalyst Core',ram:'8 GB',cpu:'250%',storage:'40 GB',price:'₹499',usd:'$5.99',desc:'Premium runtime environments for smooth cooperative play.',featured:true},
+        {name:'Synapse Prime',ram:'12 GB',cpu:'300%',storage:'60 GB',price:'₹749',usd:'$8.99',desc:'For complex and expanding plugin networks.'},
+        {name:'Overdrive Matrix',ram:'24 GB',cpu:'600%',storage:'80 GB',price:'₹1,499',usd:'$17.99',desc:'Dedicated to demanding and sustained resource loads.'},
+        {name:'Kinetic Horizon',ram:'32 GB',cpu:'800%',storage:'128 GB',price:'₹1,999',usd:'$23.99',desc:'High-throughput infrastructure for large communities.'},
+        {name:'Singularity Protocol',ram:'48 GB',cpu:'1000%',storage:'200 GB',price:'₹2,999',usd:'$35.99',desc:'Top-tier resources for dense modpacks and heavy workloads.'},
+        {name:'Custom Prowess Architecture',custom:true,desc:'Tailored hardware resources and premium cluster options.',price:'Contact for pricing'}
+      ]
+    };
+    let activeCategory='starter';
+    let cart=[];
+    const grid=document.getElementById('planGrid');
+    const money=(p)=>p.usd ? `${p.price} <small>${p.usd} / month</small>` : `${p.price} <small>Custom deployment</small>`;
+    function renderPlans(){
+      grid.innerHTML=plans[activeCategory].map((p,i)=>{
+        const custom=p.custom?' custom':'';
+        return `<article class="plan${p.featured?' featured':''}${custom}">
+          <span class="tag">${p.custom?'Bespoke solution':p.featured?'Recommended':activeCategory==='premium'?'Premium tier':activeCategory==='budget'?'Budget tier':'Cloud hosting'}</span>
+          <h3>${p.name}</h3><p class="desc">${p.desc}</p>
+          ${p.custom?'<div class="specs"><div class="spec"><span>Resources</span><strong>Tailored to you</strong></div><div class="spec"><span>Deployment</span><strong>Custom</strong></div></div>':`<div class="specs"><div class="spec"><span>▦ DDR5 RAM</span><strong>${p.ram}</strong></div><div class="spec"><span>◉ Dedicated CPU</span><strong>${p.cpu}</strong></div><div class="spec"><span>▤ Gen4 NVMe</span><strong>${p.storage}</strong></div></div>`}
+          <div class="price"><div><strong>${p.price}</strong>${p.usd?`<small>${p.usd} / month</small>`:'<small>Contact our team</small>'}</div><button class="add-btn" onclick="addToCart('${activeCategory}',${i})">＋ Add to cart</button></div>
+        </article>`;
+      }).join('');
+    }
+    document.getElementById('tabs').addEventListener('click',e=>{
+      const btn=e.target.closest('.tab');if(!btn)return;
+      activeCategory=btn.dataset.category;
+      document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===btn));renderPlans();
+    });
+    function addToCart(category,index){
+      const plan=plans[category][index];
+      cart.push({...plan,category,id:Date.now()+Math.random()});
+      updateCart();showToast();
+      // Open the Discord invite directly from the user's button click.
+      window.open(DISCORD_INVITE,'_blank','noopener,noreferrer');
+    }
+    function updateCart(){
+      document.getElementById('cartCount').textContent=cart.length;
+      const items=document.getElementById('cartItems');
+      if(!cart.length){items.innerHTML='<div class="empty">Your cart is empty.<br>Choose a hosting plan to get started.</div>';}
+      else{items.innerHTML=cart.map(item=>`<div class="cart-item"><div><strong>${item.name}</strong><small>${item.price}${item.usd?' · '+item.usd+'/mo':' · Custom quote'}</small></div><button class="remove" onclick="removeItem(${item.id})">Remove</button></di
